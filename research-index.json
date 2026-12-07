@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "repository": "ReadbytheBeach/ancient_coins",
+  "primary_language": "zh-CN",
+  "updated_on": "2026-12-07",
+  "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
+  "categories": [
+    {
+      "id": "macedon",
+      "title_zh": "马其顿王国",
+      "title_en": "Kingdom of Macedon"
+    }
+  ],
+  "kinds": {
+    "coin_research": {
+      "title_zh": "钱币研究",
+      "title_en": "Coin research"
+    }
+  },
+  "documents": [
+    {
+      "document_id": "AC-001",
+      "path": "AC-001-腓力二世-Philip-II-科洛封-Colophon/README.md",
+      "title_zh": "马其顿王国 · 腓力二世型金斯塔特（科洛封，亚历山大肖像）",
+      "title_en": "Kingdom of Macedon · Philip II Type AV Stater, Colophon, Alexander III Portrait",
+      "kind": "coin_research",
+      "category": "macedon",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-07",
+      "indexed_on": "2026-12-07",
+      "topics_zh": [
+        "马其顿王国",
+        "腓力二世",
+        "腓力三世",
+        "亚历山大大帝",
+        "阿波罗",
+        "金斯塔特",
+        "科洛封",
+        "三脚鼎",
+        "双马战车"
+      ],
+      "topics_en": [
+        "Kingdom of Macedon",
+        "Philip II",
+        "Philip III Arrhidaios",
+        "Alexander III the Great",
+        "Apollo",
+        "AV Stater",
+        "Colophon",
+        "Kolophon",
+        "tripod",
+        "biga"
+      ],
+      "question_zh": "为什么同一枚金币会出现三位马其顿君主的名字？这枚肖像版的品相与成交记录支持怎样的估值？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "NGC 6557515-002，8.66 克，MS，打制 4/5，表面 4/5，Fine Style。2023 年 1 月 10 日，这枚金币在 CNG Triton XXVI 第 120 号以 20,000 美元落槌。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "科洛封三脚鼎版以带有亚历山大面貌的阿波罗肖像著称。该版稀有，已有更高评级的同版实物见于公开拍卖。"
+        }
+      ],
+      "scope_zh": "根据盒签照片、拍卖图录和成交档案研究。未上手检查，确切存世量及同版评级分布待考。",
+      "related_ids": [],
+      "specimen": {
+        "ngc_cert": "6557515-002",
+        "grade": "MS",
+        "strike": "4/5",
+        "surface": "4/5",
+        "style": "Fine Style",
+        "weight_g": 8.66,
+        "mint": "Colophon (Kolophon)",
+        "date": "c. 322–319 BC",
+        "references": [
+          "Thompson, Philip 12",
+          "Le Rider pl. 90, 16 and pl. 93, 26",
+          "SNG ANS 309",
+          "SNG Alpha Bank 260"
+        ]
+      }
+    }
+  ]
+}
