@@ -12,7 +12,13 @@ indexed_on: "2026-12-07"
 
 **Kingdom of Macedon · Philip II Type AV Stater, Colophon, Alexander III Portrait**
 
-[返回总目录 · Research Index](../README.md)　·　[正反面与盒签 · Heritage](https://coins.ha.com/itm/ancients/greek/macedonian-kingdom-philip-ii-359-336-bc-av-stater-18mm-866-gm-11h-ngc-ms-4-5-4-5-fine-style/p/3138-29012.s)　·　[同枚成交 · CNG](https://www.cngcoins.com/Lot.aspx?BACK_URL=%2FLots.aspx%3FAUCTION_ID%3D102%26PAGE%3D6%26PAGE_NUM%3D20&LOT_ID=81655)
+[返回总目录 · Research Index](../README.md)　·　[同枚成交 · CNG](https://www.cngcoins.com/Lot.aspx?BACK_URL=%2FLots.aspx%3FAUCTION_ID%3D102%26PAGE%3D6%26PAGE_NUM%3D20&LOT_ID=81655)
+
+[![AC-001 科洛封金斯塔特，左为戴桂冠的阿波罗肖像，右为双马战车与三脚鼎](images/heritage-3138-29012.webp)](https://coins.ha.com/itm/ancients/greek/macedonian-kingdom-philip-ii-359-336-bc-av-stater-18mm-866-gm-11h-ngc-ms-4-5-4-5-fine-style/p/3138-29012.s)
+
+图片来源 · Image credit　[Heritage Auctions（HA.com） · NYINC #3138 · 预展 ID 29012](https://coins.ha.com/itm/ancients/greek/macedonian-kingdom-philip-ii-359-336-bc-av-stater-18mm-866-gm-11h-ngc-ms-4-5-4-5-fine-style/p/3138-29012.s)
+
+左图为正面，戴桂冠的阿波罗带有亚历山大三世的面貌。右图为背面，双马前腿下方可见三脚鼎，底部铭文为 **ΦΙΛΙΠΠΟΥ**。
 
 ## 盒签对照 · NGC Label
 
