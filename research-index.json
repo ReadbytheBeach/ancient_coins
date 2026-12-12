@@ -2,13 +2,18 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/ancient_coins",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-12",
   "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
   "categories": [
     {
       "id": "macedon",
       "title_zh": "马其顿王国",
       "title_en": "Kingdom of Macedon"
+    },
+    {
+      "id": "france-first-empire",
+      "title_zh": "法国第一帝国",
+      "title_en": "First French Empire"
     }
   ],
   "kinds": {
@@ -87,6 +92,73 @@
         "source_url": "https://coins.ha.com/itm/ancients/greek/macedonian-kingdom-philip-ii-359-336-bc-av-stater-18mm-866-gm-11h-ngc-ms-4-5-4-5-fine-style/p/3138-29012.s",
         "auction": "NYINC #3138",
         "preview_id": "29012",
+        "format": "screenshot"
+      }
+    },
+    {
+      "document_id": "AC-002",
+      "path": "AC-002-拿破仑一世-Napoleon-I-巴黎-Paris/README.md",
+      "title_zh": "法国第一帝国 · 拿破仑一世 1807-A 金质 5 法郎呈献样币（巴黎）",
+      "title_en": "First French Empire · Napoleon I, 1807-A Gold Proof Pattern 5 Francs, Paris",
+      "kind": "coin_research",
+      "category": "france-first-empire",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-12",
+      "indexed_on": "2026-12-12",
+      "topics_zh": [
+        "法国第一帝国",
+        "拿破仑一世",
+        "巴黎造币厂",
+        "金质 5 法郎",
+        "呈献币",
+        "样币",
+        "月桂冠",
+        "同枚成交"
+      ],
+      "topics_en": [
+        "First French Empire",
+        "Napoleon I",
+        "Paris mint",
+        "Gold 5 Francs",
+        "Presentation strike",
+        "Proof pattern",
+        "Laureate portrait",
+        "Repeat sale"
+      ],
+      "question_zh": "这枚 5 法郎为什么重达 42.25 克？同一枚金币的上次成交和底板状况支持怎样的估值？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "Heritage 盒签与 MDC 第 19 场第 1753 号同为 NGC 8772183-002，PF 61。2026 年 10 月，本币以 170,000 欧元落槌。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "含买家佣金的市场估值为 210,000–235,000 美元，参考值 220,000 美元。上次同枚成交是主要依据。法鲁克国王旧藏的 SP63 另有品相与递藏优势。"
+        }
+      ],
+      "scope_zh": "依据评级盒照片、拍卖图录及公开成交记录。未上手检查，确切存世量、本币早期递藏和币缘痕迹的深度待考。",
+      "related_ids": [],
+      "specimen": {
+        "ngc_cert": "8772183-002",
+        "grade": "PF 61",
+        "weight_g": 42.25,
+        "diameter_mm": 37,
+        "mint": "Paris (A)",
+        "date": "1807-A (dated)",
+        "references": [
+          "Gad-583",
+          "Maz-566a (R6)",
+          "VG-1892",
+          "TT 1060.1"
+        ]
+      },
+      "index_image": {
+        "path": "AC-002-拿破仑一世-Napoleon-I-巴黎-Paris/images/heritage-3138-79063.webp",
+        "alt_zh": "AC-002 巴黎金质 5 法郎，左为戴月桂冠的拿破仑一世，右为花环内的 5 FRANCS 与下方的 1807 年号",
+        "credit": "Heritage Auctions, HA.com",
+        "source_url": "https://coins.ha.com/itm/france/napoleon-gold-proof-pattern-5-francs-1807-dated-a-pr61-ngc-/p/3138-79063.s?ic4=ListView-ShortDescription-071515",
+        "auction": "NYINC #3138",
+        "preview_id": "79063",
         "format": "screenshot"
       }
     }
