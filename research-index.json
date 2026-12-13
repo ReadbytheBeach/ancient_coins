@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/ancient_coins",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-13",
   "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
   "categories": [
     {
@@ -14,6 +14,11 @@
       "id": "france-first-empire",
       "title_zh": "法国第一帝国",
       "title_en": "First French Empire"
+    },
+    {
+      "id": "thrace",
+      "title_zh": "色雷斯",
+      "title_en": "Thrace"
     }
   ],
   "kinds": {
@@ -31,7 +36,7 @@
       "kind": "coin_research",
       "category": "macedon",
       "language": "zh-CN",
-      "evidence_as_of": "2026-12-07",
+      "evidence_as_of": "2026-12-13",
       "indexed_on": "2026-12-07",
       "topics_zh": [
         "马其顿王国",
@@ -65,10 +70,16 @@
         {
           "tag": "DISCUSSION",
           "text_zh": "科洛封三脚鼎版以带有亚历山大面貌的阿波罗肖像著称。该版稀有，已有更高评级的同版实物见于公开拍卖。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "补入 2025 年 5 月同版 MS、Fine Style 标本的成交后，含佣估值更新为 29,000–36,000 美元。与 AC-003 相比，长期收藏优先考虑本币。"
         }
       ],
       "scope_zh": "根据盒签照片、拍卖图录和成交档案研究。未上手检查，确切存世量及同版评级分布待考。",
-      "related_ids": [],
+      "related_ids": [
+        "AC-003"
+      ],
       "specimen": {
         "ngc_cert": "6557515-002",
         "grade": "MS",
@@ -161,6 +172,130 @@
         "preview_id": "79063",
         "format": "screenshot"
       }
+    },
+    {
+      "document_id": "AC-003",
+      "path": "AC-003-亚历山大大帝-Alexander-III-拜占庭-Byzantium/README.md",
+      "title_zh": "色雷斯 · 拜占庭金斯塔特（利西马科斯型，神化的亚历山大三世）",
+      "title_en": "Thrace · Byzantium AV Stater, Lysimachus Type, Deified Alexander III",
+      "kind": "coin_research",
+      "category": "thrace",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-13",
+      "indexed_on": "2026-12-13",
+      "topics_zh": [
+        "色雷斯",
+        "拜占庭",
+        "利西马科斯",
+        "亚历山大大帝",
+        "金斯塔特",
+        "阿蒙神羊角",
+        "雅典娜",
+        "胜利女神",
+        "三叉戟",
+        "组合字母",
+        "断代"
+      ],
+      "topics_en": [
+        "Thrace",
+        "Byzantium",
+        "Byzantion",
+        "Lysimachus",
+        "Lysimachos",
+        "Alexander III the Great",
+        "AV Stater",
+        "Horn of Ammon",
+        "Athena",
+        "Nike",
+        "trident",
+        "monogram",
+        "Mithradates VI"
+      ],
+      "question_zh": "这枚亚历山大肖像金币为什么有两种断代？特殊的 Δ 组合字母值得多少溢价？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "NGC 6559109-001，8.61 克，Choice MS，打制 5/5，表面 4/5。2024 年 8 月在 Heritage 第 3118 场第 33017 号以 11,000 美元落槌，含佣 13,200 美元。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "本次预展调整了断代。特殊 Δ 组合字母的存世数量仍待考，暂不计入额外溢价。含佣估值为 13,000–16,000 美元。"
+        }
+      ],
+      "scope_zh": "依据 Heritage 两次图录、NGC 盒签、照片与公开成交。未上手检查，确切铸期和该组合字母的存世量待考。",
+      "related_ids": [
+        "AC-001"
+      ],
+      "specimen": {
+        "ngc_cert": "6559109-001",
+        "grade": "Choice MS",
+        "strike": "5/5",
+        "surface": "4/5",
+        "weight_g": 8.61,
+        "diameter_mm": 20,
+        "mint": "Byzantium (Byzantion)",
+        "date": "c. 150–100 BC (NGC label)",
+        "references": [
+          "Müller – (Heritage 3138)",
+          "Cf. Marinescu, issue 158 (tetradrachm monogram only)"
+        ]
+      },
+      "index_image": {
+        "path": "AC-003-亚历山大大帝-Alexander-III-拜占庭-Byzantium/images/heritage-3138-64001.webp",
+        "alt_zh": "AC-003 拜占庭金斯塔特，正面为戴王带、带阿蒙神羊角的亚历山大，附 Heritage 预展说明",
+        "credit": "Heritage Auctions, HA.com",
+        "source_url": "https://coins.ha.com/itm/ancients/greek/thrace-byzantium-ca-150-100-bc-av-stater-20mm-861-gm-11h-ngc-choice-ms-5-5-4-5/p/3138-64001.s",
+        "auction": "NYINC #3138",
+        "preview_id": "64001",
+        "format": "screenshot"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "path": "comparisons/AC-001-vs-AC-003.md",
+      "title_zh": "两枚亚历山大肖像金币如何取舍",
+      "title_en": "Two Portraits of Alexander III · Colophon and Byzantium",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-13",
+      "related_ids": [
+        "AC-001",
+        "AC-003"
+      ],
+      "auction": "Heritage NYINC #3138",
+      "currency": "USD",
+      "buyer_premium_percent": 22,
+      "preferred_id": "AC-001",
+      "estimates": [
+        {
+          "document_id": "AC-001",
+          "preview_id": "29012",
+          "estimated_with_premium": [
+            29000,
+            36000
+          ],
+          "target_hammer": [
+            24000,
+            26000
+          ],
+          "max_hammer": 28000,
+          "max_with_premium": 34160
+        },
+        {
+          "document_id": "AC-003",
+          "preview_id": "64001",
+          "estimated_with_premium": [
+            13000,
+            16000
+          ],
+          "target_hammer": [
+            10000,
+            11000
+          ],
+          "max_hammer": 12000,
+          "max_with_premium": 14640
+        }
+      ]
     }
   ]
 }

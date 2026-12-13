@@ -4,6 +4,12 @@
 
 Each record follows one specimen through its attribution, grade, provenance and auction history. Chinese notes include English label text and catalogue references.
 
+## 专题比较 · Comparisons
+
+[**两枚亚历山大肖像金币如何取舍 · AC-001 与 AC-003**](comparisons/AC-001-vs-AC-003.md)　·　[完整档案 AC-001](AC-001-腓力二世-Philip-II-科洛封-Colophon/README.md)　·　[完整档案 AC-003](AC-003-亚历山大大帝-Alexander-III-拜占庭-Byzantium/README.md)
+
+2026-12-13　[Heritage NYINC 第 3138 场](https://coins.ha.com/c/auction-home.zx?saleNo=3138)。科洛封的桂冠阿波罗与拜占庭的羊角亚历山大，比较两种肖像、同枚成交、含佣估值与竞价上限。
+
 ## 研究索引 · Research Index
 
 ### 马其顿王国 · Kingdom of Macedon
@@ -30,4 +36,16 @@ Each record follows one specimen through its attribution, grade, provenance and 
 
 [**AC-002 完整档案**](AC-002-拿破仑一世-Napoleon-I-巴黎-Paris/README.md) · 42.25 g · NGC 8772183-002 · [MDC 上次成交](https://www.numisbids.com/sale/11035/lot/1753)
 
-[结构化索引 · Machine-readable index](research-index.json) · 更新于 2026-12-12
+### 色雷斯 · Thrace
+
+| 编号 · ID | 中文档案 | English title | 铸期 · Struck | 评级 · Grade |
+|---|---|---|---|---|
+| AC-003 | [拜占庭金斯塔特 · 神化的亚历山大三世](AC-003-亚历山大大帝-Alexander-III-拜占庭-Byzantium/README.md) | [Byzantium AV Stater · Deified Alexander III, Lysimachus Type](AC-003-亚历山大大帝-Alexander-III-拜占庭-Byzantium/README.md) | 约公元前 150–100 年（盒签） | NGC Choice MS 5/5 · 4/5 |
+
+[<img src="AC-003-亚历山大大帝-Alexander-III-拜占庭-Byzantium/images/heritage-3138-64001.webp" alt="AC-003 拜占庭金斯塔特，正面为戴王带、带阿蒙神羊角的亚历山大，附 Heritage 预展说明" width="420">](https://coins.ha.com/itm/ancients/greek/thrace-byzantium-ca-150-100-bc-av-stater-20mm-861-gm-11h-ngc-choice-ms-5-5-4-5/p/3138-64001.s)
+
+图片来源 · Image credit　[Heritage Auctions（HA.com） · NYINC #3138 · 预展 ID 64001](https://coins.ha.com/itm/ancients/greek/thrace-byzantium-ca-150-100-bc-av-stater-20mm-861-gm-11h-ngc-choice-ms-5-5-4-5/p/3138-64001.s)
+
+[**AC-003 完整档案**](AC-003-亚历山大大帝-Alexander-III-拜占庭-Byzantium/README.md) · 8.61 g · NGC 6559109-001 · [Heritage 上次成交](https://www.numisbids.com/sale/8258/lot/33017) · [与 AC-001 对比](comparisons/AC-001-vs-AC-003.md)
+
+[结构化索引 · Machine-readable index](research-index.json) · 更新于 2026-12-13
