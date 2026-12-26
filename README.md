@@ -60,4 +60,16 @@ Each record follows one specimen through its attribution, grade, provenance and 
 
 [**AC-004 完整档案**](AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/README.md) · 16.80 g · NGC 6055297-001 · [Roma 2020 疑似同枚](https://www.numisbids.com/sale/4154/lot/337) · [14 笔历史成交](AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/auction-records.csv) · [Taylor 2024 论文](https://www.archaeopresspublishing.com/ojs/index.php/koinon/article/view/2791)
 
+### 西西里岛 · Sicily
+
+| 编号 · ID | 中文档案 | English title | 铸期 · Struck | 评级 · Grade |
+|---|---|---|---|---|
+| AC-005 | [纳克索斯四德拉克马银币 · 酒神与西勒诺斯](AC-005-西西里-Sicily-纳克索斯-Naxos/README.md) | [Naxos AR Tetradrachm · Dionysos and Silenos](AC-005-西西里-Sicily-纳克索斯-Naxos/README.md) | 约公元前 461–430 年 | CNG Near EF |
+
+[![AC-005 纳克索斯四德拉克马银币，Randazzo 230，左为酒神侧像，右为蹲坐举杯的西勒诺斯](AC-005-西西里-Sicily-纳克索斯-Naxos/images/cng-triton-xxx-48-randazzo-230.png)](https://cngcoins.com/Lot.aspx?BACK_URL=%2FLots.aspx%3FIS_ADVANCED%3D1%26PAGE%3D1%26PAGE_NUM%3D100%26SEARCH_IN_CONTAINER_TYPE_ID_1%3D1%26SEARCH_IN_CONTAINER_TYPE_ID_2%3D1%26SEARCH_IN_CONTAINER_TYPE_ID_3%3D1%26SEARCH_IN_ITEM_ADD_DATE%3D1%26dd_ITEM_ADD_DATE%3D1%26mm_ITEM_ADD_DATE%3D6%26yyyy_ITEM_ADD_DATE%3D2022&LOT_ID=217513)
+
+图片来源 · Image credit　[Classical Numismatic Group · Triton XXX · Lot 48](https://cngcoins.com/Lot.aspx?BACK_URL=%2FLots.aspx%3FIS_ADVANCED%3D1%26PAGE%3D1%26PAGE_NUM%3D100%26SEARCH_IN_CONTAINER_TYPE_ID_1%3D1%26SEARCH_IN_CONTAINER_TYPE_ID_2%3D1%26SEARCH_IN_CONTAINER_TYPE_ID_3%3D1%26SEARCH_IN_ITEM_ADD_DATE%3D1%26dd_ITEM_ADD_DATE%3D1%26mm_ITEM_ADD_DATE%3D6%26yyyy_ITEM_ADD_DATE%3D2022&LOT_ID=217513)　·　[拍卖页与高清图](https://auctions.cngcoins.com/lots/view/4-NZZKAP)
+
+[**AC-005 完整档案**](AC-005-西西里-Sicily-纳克索斯-Naxos/README.md) · 17.35 g · Cahn 54 · [Randazzo 230 窖藏著录](https://www.academia.edu/126124351/The_Randazzo_Hoard_1980_and_Sicilian_Chronology_in_the_Early_Fifth_Century_B_C) · [5 笔同模成交](AC-005-西西里-Sicily-纳克索斯-Naxos/auction-records.csv) · [同窖藏 231 号对照](https://nomosag.com/nomos-1/25)
+
 [结构化索引 · Machine-readable index](research-index.json) · 更新于 2026-12-26

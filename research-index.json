@@ -24,6 +24,11 @@
       "id": "bactria",
       "title_zh": "巴克特里亚",
       "title_en": "Bactria"
+    },
+    {
+      "id": "sicily",
+      "title_zh": "西西里岛",
+      "title_en": "Sicily"
     }
   ],
   "kinds": {
@@ -407,6 +412,155 @@
           "url": "https://www.numisbids.com/sale/4154/lot/337",
           "status": "probable, unconfirmed",
           "hammer_gbp": 15000
+        }
+      }
+    },
+    {
+      "document_id": "AC-005",
+      "path": "AC-005-西西里-Sicily-纳克索斯-Naxos/README.md",
+      "title_zh": "西西里岛 · 纳克索斯四德拉克马银币（酒神与西勒诺斯）",
+      "title_en": "Sicily · Naxos AR Tetradrachm, Dionysos and Silenos",
+      "kind": "coin_research",
+      "category": "sicily",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-26",
+      "indexed_on": "2026-12-26",
+      "topics_zh": [
+        "西西里岛",
+        "纳克索斯",
+        "四德拉克马银币",
+        "狄俄尼索斯",
+        "酒神",
+        "西勒诺斯",
+        "埃特纳大师",
+        "兰达佐窖藏",
+        "模裂",
+        "递藏"
+      ],
+      "topics_en": [
+        "Sicily",
+        "Naxos",
+        "ΝΑΧΙΟΝ",
+        "AR Tetradrachm",
+        "Dionysos",
+        "Silenos",
+        "Aitna Master",
+        "Cahn 54",
+        "Randazzo 230",
+        "Columbus Collection",
+        "Triton XXX 48",
+        "NFA XVIII 40",
+        "Heritage 3138 31005"
+      ],
+      "question_zh": "如何识别 Randazzo 230 的模裂与币坯缺口？哪些同模成交能支持 CNG 的 20 万美元估价？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "CNG Triton XXX 第 48 号，17.35 克，Near EF。图录确认是 Randazzo 230，曾见于 1987 年 NFA XVIII 第 40 号。2009 年成交 775,000 瑞郎的同窖藏标本为 231 号。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "较有参考价值的是 2018 年两笔同模成交。若币边稳定且未见修补，拍前研究以落槌 160,000 美元为理想价，180,000 美元为上限，含官网佣金 220,500 美元。"
+        }
+      ],
+      "scope_zh": "依据拍卖图录、公开照片与窖藏专著。边裂深度、1987 年落槌和最新存世数量尚未核实。",
+      "related_ids": [],
+      "specimen": {
+        "grade": "Near EF",
+        "grade_source": "CNG",
+        "weight_g": 17.35,
+        "diameter_mm": 30,
+        "die_axis_h": 11,
+        "mint": "Naxos, Sicily",
+        "date": "Circa 461–430 BC (CNG)",
+        "references": [
+          "Cahn 54 (V39/R45)",
+          "HGC 2, 983",
+          "SNG ANS 515",
+          "Kraay & Hirmer 6",
+          "Randazzo 230 (this coin)"
+        ],
+        "provenance": [
+          "Randazzo, Sicily, 1980 (CH VII, 17)",
+          "Numismatic Fine Arts XVIII, 1987-03-31, lot 40",
+          "Columbus Collection"
+        ]
+      },
+      "index_image": {
+        "path": "AC-005-西西里-Sicily-纳克索斯-Naxos/images/cng-triton-xxx-48-randazzo-230.png",
+        "alt_zh": "AC-005 纳克索斯四德拉克马银币，Randazzo 230，左为酒神侧像，右为蹲坐举杯的西勒诺斯",
+        "credit": "Classical Numismatic Group, LLC",
+        "source_url": "https://cngcoins.com/Lot.aspx?BACK_URL=%2FLots.aspx%3FIS_ADVANCED%3D1%26PAGE%3D1%26PAGE_NUM%3D100%26SEARCH_IN_CONTAINER_TYPE_ID_1%3D1%26SEARCH_IN_CONTAINER_TYPE_ID_2%3D1%26SEARCH_IN_CONTAINER_TYPE_ID_3%3D1%26SEARCH_IN_ITEM_ADD_DATE%3D1%26dd_ITEM_ADD_DATE%3D1%26mm_ITEM_ADD_DATE%3D6%26yyyy_ITEM_ADD_DATE%3D2022&LOT_ID=217513",
+        "auction": "Triton XXX",
+        "lot": "48",
+        "format": "photograph"
+      },
+      "additional_images": [
+        {
+          "path": "AC-005-西西里-Sicily-纳克索斯-Naxos/images/nomos-1-25-randazzo-231.jpg",
+          "alt_zh": "对照标本 Randazzo 231，正面下方有缺口，背面可见西勒诺斯和双耳杯",
+          "credit": "Nomos AG",
+          "source_url": "https://nomosag.com/nomos-1/25",
+          "auction": "Nomos 1",
+          "lot": "25",
+          "format": "photograph"
+        },
+        {
+          "path": "AC-005-西西里-Sicily-纳克索斯-Naxos/images/nomos-21-80-cahn-54-25.jpg",
+          "alt_zh": "对照标本 Cahn 54.25，酒神鼻下与嘴前尚无明显模裂凸纹",
+          "credit": "Nomos AG",
+          "source_url": "https://nomosag.com/nomos-21/80",
+          "auction": "Nomos 21",
+          "lot": "80",
+          "format": "photograph"
+        }
+      ],
+      "auction_records": "AC-005-西西里-Sicily-纳克索斯-Naxos/auction-records.csv",
+      "paper": {
+        "title": "The Randazzo Hoard 1980 and Sicilian Chronology in the Early Fifth Century B.C.",
+        "author": "Carmen Arnold-Biucchi",
+        "year": 1990,
+        "pages": "29–30",
+        "url": "https://www.academia.edu/126124351/The_Randazzo_Hoard_1980_and_Sicilian_Chronology_in_the_Early_Fifth_Century_B_C"
+      },
+      "auction": {
+        "house": "Classical Numismatic Group",
+        "sale": "Triton XXX",
+        "lot": "48",
+        "lot_id": 217513,
+        "date_local": "2027-01-12",
+        "session_start": "2027-01-12T09:00:00-05:00",
+        "currency": "USD",
+        "estimate": 200000,
+        "buyer_premium_percent": 22.5,
+        "other_channels_premium_percent": 25,
+        "snapshot_date": "2026-12-26",
+        "bid_at_snapshot": 150000,
+        "bid_count_at_snapshot": 4,
+        "status": "pre-sale",
+        "result": null,
+        "url": "https://auctions.cngcoins.com/lots/view/4-NZZKAP"
+      },
+      "analysis": {
+        "target_hammer_usd": [
+          160000,
+          170000
+        ],
+        "max_hammer_usd": 180000,
+        "max_with_premium_usd": 220500,
+        "comparables_count": 5,
+        "comparison_lot": {
+          "house": "Heritage Auctions",
+          "sale": "3138",
+          "lot": "31005",
+          "relationship": "same dies, different specimen",
+          "url": "https://coins.ha.com/itm/ancients/greek/ancients-sicily-naxos-ca-460-bc-ar-tetradrachm-28mm-1336-gm-4h-xf-fragmentary-crystalized/o/3138-31005.s?ic4=GalleryView-ShortDescription-071515",
+          "weight_g": 13.36,
+          "grade": "XF, fragmentary, crystalized",
+          "bid_at_snapshot": 6250,
+          "currency": "USD",
+          "snapshot_date": "2026-12-26",
+          "result": null
         }
       }
     }
