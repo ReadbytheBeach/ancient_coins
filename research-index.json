@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/ancient_coins",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-13",
+  "updated_on": "2026-12-26",
   "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
   "categories": [
     {
@@ -19,6 +19,11 @@
       "id": "thrace",
       "title_zh": "色雷斯",
       "title_en": "Thrace"
+    },
+    {
+      "id": "bactria",
+      "title_zh": "巴克特里亚",
+      "title_en": "Bactria"
     }
   ],
   "kinds": {
@@ -248,6 +253,161 @@
         "auction": "NYINC #3138",
         "preview_id": "64001",
         "format": "screenshot"
+      }
+    },
+    {
+      "document_id": "AC-004",
+      "path": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/README.md",
+      "title_zh": "巴克特里亚 · 索菲特斯四德拉克马银币（头盔肖像与公鸡）",
+      "title_en": "Bactria · Sophytes AR Tetradrachm, Helmeted Portrait and Cockerel",
+      "kind": "coin_research",
+      "category": "bactria",
+      "language": "zh-CN",
+      "evidence_as_of": "2026-12-26",
+      "indexed_on": "2026-12-26",
+      "topics_zh": [
+        "大夏",
+        "巴克特里亚",
+        "索菲特斯",
+        "塞琉古一世",
+        "四德拉克马银币",
+        "阿提卡式头盔",
+        "公鸡",
+        "双蛇杖",
+        "模具研究",
+        "递藏",
+        "图版币"
+      ],
+      "topics_en": [
+        "Bactria",
+        "Baktria",
+        "Sophytes",
+        "Sophytos",
+        "ΣΩΦΥΤΟΥ",
+        "Seleukos I",
+        "AR Tetradrachm",
+        "Cockerel",
+        "Kerykeion",
+        "KOINON VII",
+        "O3/R3",
+        "Roma XX 337",
+        "Heritage 3138 31061"
+      ],
+      "question_zh": "Heritage 第 31061 号是否就是 Taylor 图 1 第 23 号？同模成交能支持怎样的出价？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "Heritage 3138 / 31061，NGC 6055297-001，16.80 克，Choice AU★，双 5/5，Fine Style。Taylor 收录 23 枚四德拉克马，其中 O3/R3 同模 9 枚，图 1 第 23 号对应 Roma XX 第 337 号。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "两场照片高度吻合，同一实物的判断仍待书面确认。9 枚标本各取一次 Roma 落槌，中位数为 16,000 英镑。拍前研究建议以 22,000 美元为落槌上限，含佣 26,840 美元。"
+        }
+      ],
+      "scope_zh": "以盒签、原图、论文和公开成交为据。尚未上手，实际存世量、评级排名和早期来源未能独立确认。",
+      "related_ids": [
+        "AC-001"
+      ],
+      "specimen": {
+        "ngc_cert": "6055297-001",
+        "grade": "Choice AU★",
+        "strike": "5/5",
+        "surface": "5/5",
+        "style": "Fine Style",
+        "weight_g": 16.8,
+        "diameter_mm": 27,
+        "die_axis_h": 6,
+        "mint": "Uncertain, traditionally attributed to Bactria",
+        "date": "c. mid-3rd century BC (NGC label)",
+        "references": [
+          "Taylor (2024), Series 8.2, O3/R3",
+          "Possible match to Fig. 1, Cat. 23 (Roma XX, lot 337)"
+        ]
+      },
+      "index_image": {
+        "path": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/images/heritage-3138-31061-obverse.jpg",
+        "alt_zh": "AC-004 索菲特斯四德拉克马银币正面，戴桂冠和阿提卡式头盔的男性右像",
+        "credit": "Heritage Auctions, HA.com",
+        "source_url": "https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515",
+        "auction": "NYINC #3138",
+        "lot": "31061",
+        "format": "photograph"
+      },
+      "additional_images": [
+        {
+          "path": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/images/heritage-3138-31061-reverse.jpg",
+          "alt_zh": "AC-004 银币背面，向右站立的公鸡、双蛇杖与希腊铭文 ΣΩΦΥΤΟΥ",
+          "credit": "Heritage Auctions, HA.com",
+          "source_url": "https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515",
+          "auction": "NYINC #3138",
+          "lot": "31061",
+          "format": "photograph"
+        },
+        {
+          "path": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/images/heritage-3138-31061-ngc-obverse.jpg",
+          "alt_zh": "NGC 6055297-001 评级盒正面，Ch AU★，打制与表面各 5/5，Fine Style",
+          "credit": "Heritage Auctions, HA.com",
+          "source_url": "https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515",
+          "auction": "NYINC #3138",
+          "lot": "31061",
+          "format": "photograph"
+        },
+        {
+          "path": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/images/heritage-3138-31061-ngc-reverse.jpg",
+          "alt_zh": "NGC 评级盒背面，右向公鸡图案",
+          "credit": "Heritage Auctions, HA.com",
+          "source_url": "https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515",
+          "auction": "NYINC #3138",
+          "lot": "31061",
+          "format": "photograph"
+        },
+        {
+          "path": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/images/roma-xx-337.jpg",
+          "alt_zh": "Roma XX 第 337 号，2020 年正背面对照图，Taylor 图 1 第 23 号",
+          "credit": "Roma Numismatics Ltd, via NumisBids",
+          "source_url": "https://www.numisbids.com/sale/4154/lot/337",
+          "auction": "Roma XX",
+          "lot": "337",
+          "format": "photograph"
+        }
+      ],
+      "auction_records": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/auction-records.csv",
+      "paper": {
+        "title": "Tetradrachms and Didrachms of Sophytos",
+        "author": "Lloyd W. H. Taylor",
+        "journal": "KOINON VII (2024)",
+        "pages": "93–104",
+        "url": "https://www.archaeopresspublishing.com/ojs/index.php/koinon/article/view/2791",
+        "author_copy": "https://www.academia.edu/126490278/Tetradrachms_and_Didrachms_of_Sophytos"
+      },
+      "auction": {
+        "house": "Heritage Auctions",
+        "sale": "3138",
+        "lot": "31061",
+        "date_local": "2027-01-11",
+        "currency": "USD",
+        "buyer_premium_percent": 22,
+        "snapshot_date": "2026-12-26",
+        "bid_at_snapshot": 17000,
+        "status": "pre-sale",
+        "result": null
+      },
+      "analysis": {
+        "target_hammer_usd": [
+          19000,
+          20000
+        ],
+        "max_hammer_usd": 22000,
+        "max_with_premium_usd": 26840,
+        "forecast_hammer_usd": [
+          20000,
+          28000
+        ],
+        "previous_sale_candidate": {
+          "url": "https://www.numisbids.com/sale/4154/lot/337",
+          "status": "probable, unconfirmed",
+          "hammer_gbp": 15000
+        }
       }
     }
   ],

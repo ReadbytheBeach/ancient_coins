@@ -48,4 +48,16 @@ Each record follows one specimen through its attribution, grade, provenance and 
 
 [**AC-003 完整档案**](AC-003-亚历山大大帝-Alexander-III-拜占庭-Byzantium/README.md) · 8.61 g · NGC 6559109-001 · [Heritage 上次成交](https://www.numisbids.com/sale/8258/lot/33017) · [与 AC-001 对比](comparisons/AC-001-vs-AC-003.md)
 
-[结构化索引 · Machine-readable index](research-index.json) · 更新于 2026-12-13
+### 巴克特里亚 · Bactria
+
+| 编号 · ID | 中文档案 | English title | 铸期 · Struck | 评级 · Grade |
+|---|---|---|---|---|
+| AC-004 | [索菲特斯四德拉克马银币 · 头盔肖像与公鸡](AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/README.md) | [Sophytes AR Tetradrachm · Helmeted Portrait and Cockerel](AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/README.md) | 约公元前 3 世纪中叶（盒签） | NGC Choice AU★ 5/5 · 5/5 · Fine Style |
+
+[<img src="AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/images/heritage-3138-31061-obverse.jpg" alt="AC-004 索菲特斯四德拉克马银币正面，戴桂冠和阿提卡式头盔的男性右像" width="46%">](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515) [<img src="AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/images/heritage-3138-31061-reverse.jpg" alt="AC-004 银币背面，向右站立的公鸡、双蛇杖与希腊铭文 ΣΩΦΥΤΟΥ" width="46%">](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515)
+
+图片来源 · Image credit　[Heritage Auctions（HA.com） · NYINC #3138 · Lot 31061](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515)
+
+[**AC-004 完整档案**](AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/README.md) · 16.80 g · NGC 6055297-001 · [Roma 2020 疑似同枚](https://www.numisbids.com/sale/4154/lot/337) · [14 笔历史成交](AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/auction-records.csv) · [Taylor 2024 论文](https://www.archaeopresspublishing.com/ojs/index.php/koinon/article/view/2791)
+
+[结构化索引 · Machine-readable index](research-index.json) · 更新于 2026-12-26
