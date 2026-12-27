@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/ancient_coins",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-26",
+  "updated_on": "2026-12-27",
   "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
   "categories": [
     {
@@ -268,7 +268,7 @@
       "kind": "coin_research",
       "category": "bactria",
       "language": "zh-CN",
-      "evidence_as_of": "2026-12-26",
+      "evidence_as_of": "2026-12-27",
       "indexed_on": "2026-12-26",
       "topics_zh": [
         "大夏",
@@ -281,7 +281,14 @@
         "双蛇杖",
         "模具研究",
         "递藏",
-        "图版币"
+        "图版币",
+        "M 字版",
+        "旁遮普",
+        "帕提亚",
+        "模具修刻",
+        "同枚复拍",
+        "价格趋势",
+        "转售成本"
       ],
       "topics_en": [
         "Bactria",
@@ -296,9 +303,14 @@
         "KOINON VII",
         "O3/R3",
         "Roma XX 337",
-        "Heritage 3138 31061"
+        "Heritage 3138 31061",
+        "Series 8.2",
+        "Sushma Jansari",
+        "Stefan Härtel",
+        "Lloyd W. H. Taylor",
+        "repeat sales"
       ],
-      "question_zh": "Heritage 第 31061 号是否就是 Taylor 图 1 第 23 号？同模成交能支持怎样的出价？",
+      "question_zh": "M 字版能解决哪些学术问题？Heritage 第 31061 号是否就是 Taylor 图 1 第 23 号？历史成交支持怎样的出价？",
       "reading_summary": [
         {
           "tag": "FACT",
@@ -306,12 +318,17 @@
         },
         {
           "tag": "DISCUSSION",
-          "text_zh": "两场照片高度吻合，同一实物的判断仍待书面确认。9 枚标本各取一次 Roma 落槌，中位数为 16,000 英镑。拍前研究建议以 22,000 美元为落槌上限，含佣 26,840 美元。"
+          "text_zh": "论文中的第 14 号支持四德拉克马由无标记向 M 标记演变。第 23 号与 Heritage #31061 的同一实物关系待书面确认。铸地、断代与肖像身份均有不同解释。"
+        },
+        {
+          "tag": "MARKET",
+          "text_zh": "22 笔成交中，9 枚 O3/R3 去重落槌中位数为 16,000 英镑。两次复拍分别为 −29.4% 与 +51.9%，不足以推断稳定升值。以转售为先，上限 19,000 美元。图版身份确认后，收藏上限 22,000 美元。"
         }
       ],
       "scope_zh": "以盒签、原图、论文和公开成交为据。尚未上手，实际存世量、评级排名和早期来源未能独立确认。",
       "related_ids": [
-        "AC-001"
+        "AC-001",
+        "AC-003"
       ],
       "specimen": {
         "ngc_cert": "6055297-001",
@@ -395,15 +412,22 @@
         "snapshot_date": "2026-12-26",
         "bid_at_snapshot": 17000,
         "status": "pre-sale",
-        "result": null
+        "result": null,
+        "next_bid_at_snapshot": 17500,
+        "bid_with_premium_at_snapshot": 20740,
+        "activity_at_snapshot": {
+          "bids_plus_registered_phone_bidders": 25,
+          "lot_tracking_activity": 80,
+          "page_views": 576
+        }
       },
       "analysis": {
         "target_hammer_usd": [
-          19000,
-          20000
+          17500,
+          19000
         ],
-        "max_hammer_usd": 22000,
-        "max_with_premium_usd": 26840,
+        "max_hammer_usd": 19000,
+        "max_with_premium_usd": 23180,
         "forecast_hammer_usd": [
           20000,
           28000
@@ -411,9 +435,67 @@
         "previous_sale_candidate": {
           "url": "https://www.numisbids.com/sale/4154/lot/337",
           "status": "probable, unconfirmed",
-          "hammer_gbp": 15000
+          "hammer_gbp": 15000,
+          "taylor_catalogue_number": 23,
+          "date": "2020-10-29",
+          "usd_per_gbp": 1.289,
+          "hammer_usd": 19335,
+          "with_20pct_premium_usd": 23202
+        },
+        "initial_assessment": {
+          "date": "2026-12-26",
+          "target_hammer_usd": [
+            19000,
+            20000
+          ],
+          "max_hammer_usd": 22000,
+          "max_with_premium_usd": 26840
+        },
+        "as_of": "2026-12-27",
+        "focus": "resale",
+        "forecast_as_of": "2026-12-26",
+        "conditional_collection": {
+          "requires_written_plate_match": true,
+          "target_hammer_usd": [
+            20000,
+            22000
+          ],
+          "max_with_premium_usd": 26840
+        },
+        "resale_example": {
+          "assumed_seller_fee_percent": 10,
+          "purchase_hammer_usd": 19000,
+          "break_even_hammer_usd_rounded": 25756
+        },
+        "price_history": {
+          "completed_sales": 22,
+          "distinct_male_tetradrachms_in_taylor": 19,
+          "unattributed_sales": 1,
+          "o3_r3_distinct": 9,
+          "o3_r3_median_hammer_gbp": 16000,
+          "o3_r3_sample_years": [
+            2018,
+            2023
+          ],
+          "o3_r3_repeat_change_pct_gbp": {
+            "cat_15": -29.4,
+            "cat_22": 51.9
+          },
+          "roma_first_observed_gbp": {
+            "series_8_2": {
+              "n": 10,
+              "median": 16500
+            },
+            "series_8_1": {
+              "n": 7,
+              "median": 22000
+            }
+          }
         }
-      }
+      },
+      "academic_notes": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/academic-notes.md",
+      "price_trends": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/price-trends.md",
+      "price_chart": "AC-004-索菲特斯-Sophytes-巴克特里亚-Bactria/images/o3-r3-hammers.svg"
     },
     {
       "document_id": "AC-005",
