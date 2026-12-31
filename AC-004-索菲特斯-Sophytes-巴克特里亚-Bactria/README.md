@@ -14,6 +14,8 @@ indexed_on: "2026-12-26"
 
 [返回总目录 · Research Index](../README.md)　·　[Heritage #31061](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515)　·　[Roma XX #337](https://www.numisbids.com/sale/4154/lot/337)　·　[Taylor 论文](https://www.archaeopresspublishing.com/ojs/index.php/koinon/article/view/2791)　·　[学术价值与 M 字版](academic-notes.md)　·　[历史价格图与回本测算](price-trends.md)　·　[22 笔成交 CSV](auction-records.csv)
 
+> **[下载 Taylor 论文中文互动图解 · HTML](https://github.com/ReadbytheBeach/ancient_coins/raw/refs/heads/main/AC-004-%E7%B4%A2%E8%8F%B2%E7%89%B9%E6%96%AF-Sophytes-%E5%B7%B4%E5%85%8B%E7%89%B9%E9%87%8C%E4%BA%9A-Bactria/Sophytos_KOINON_VII_%E4%B8%AD%E6%96%87%E5%9B%BE%E8%A7%A3.html)**　保存后用浏览器打开，图片已内嵌，可离线查阅。第 03 节用第 14 号解释 M 标记与模具修刻，第 04 节可查询全部 43 枚标本，第 06 节并排放大 Roma 与 Heritage 的五处细节。
+
 **拍前研究 · 2026 年 12 月 27 日**　这枚币最值得查证的是，它是否就是 Taylor 论文图 1 中的第 23 号。对研究者，M 标记和模具的修刻能帮助确定铸造先后。对买家，九枚同模币的公开成交尚未显示稳定升值。**以转售为先，研究上限取 $19,000 落槌，含佣 $23,180**。只有在图版身份得到书面确认、且愿意为收藏价值付费时，才考虑提高至 $20,000–22,000。Heritage 仍在拍前阶段。
 
 [<img src="images/heritage-3138-31061-obverse.jpg" alt="AC-004 索菲特斯四德拉克马银币正面，戴桂冠和阿提卡式头盔的男性右像" width="48%">](images/heritage-3138-31061-obverse.jpg) [<img src="images/heritage-3138-31061-reverse.jpg" alt="AC-004 银币背面，向右站立的公鸡、双蛇杖与希腊铭文 ΣΩΦΥΤΟΥ" width="48%">](images/heritage-3138-31061-reverse.jpg)
@@ -197,6 +199,7 @@ Heritage 拍品页显示距截止约 16 天时，出价与登记电话竞投者�
 
 | 入口 | 阅读提示 |
 |---|---|
+| [中文互动图解 · KOINON VII](Sophytos_KOINON_VII_中文图解.html) · [下载 HTML](https://github.com/ReadbytheBeach/ancient_coins/raw/refs/heads/main/AC-004-%E7%B4%A2%E8%8F%B2%E7%89%B9%E6%96%AF-Sophytes-%E5%B7%B4%E5%85%8B%E7%89%B9%E9%87%8C%E4%BA%9A-Bactria/Sophytos_KOINON_VII_%E4%B8%AD%E6%96%87%E5%9B%BE%E8%A7%A3.html) | 23 枚四德拉克马与 20 枚二德拉克马按模具配对排列。第 34 号保留作者与拍卖图录对重量、字母的不同记录。第 23 号对应 Roma XX 第 337 号，与 Heritage 第 31061 号是否为同一实物仍待书面核实。 |
 | [作者公开页面 · Academia.edu](https://www.academia.edu/126490278/Tetradrachms_and_Didrachms_of_Sophytos) | 查找 **Figure 1 / Cat. no. 23**，再查文末 **O3 R3**、**16.80**、**lot 337**。表 1、表 2 列出样本和模具分布。下载可能需要登录 |
 | [期刊论文页](https://www.archaeopresspublishing.com/ojs/index.php/koinon/article/view/2791) · [第七卷目录](https://www.archaeopresspublishing.com/ojs/index.php/koinon/issue/view/107) | 核对作者、页码及出版日期。期刊平台 PDF 可能需要订阅 |
 | [Archaeopress 出版社 · KOINON VII, 2024](https://www.archaeopress.com/Archaeopress/Products/9781803279152) | 222 页，彩色插图。归档时整卷个人 PDF £16，纸本附 PDF £50，机构 PDF £50。纸本 ISBN 9781803279152，电子版 ISBN 9781803279169 |
