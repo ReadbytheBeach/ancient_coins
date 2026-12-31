@@ -1,6 +1,6 @@
 # AC-004 · 索菲特斯的学术价值与 M 字版
 
-**Sophytes / Sophytos · Attribution, iconography and die links**　·　2026-12-27
+**Sophytes / Sophytos · Attribution, iconography and die links**　·　2026-12-31
 
 [返回藏品档案与原图](README.md)　·　[历史价格与复拍](price-trends.md)　·　[Taylor 2024 论文全文](https://www.academia.edu/126490278/Tetradrachms_and_Didrachms_of_Sophytos)
 
@@ -10,7 +10,7 @@
 
 [<img src="images/heritage-3138-31061-obverse.jpg" width="46%" alt="币正面，右向男性头盔肖像、月桂枝和翼形护颊，颈部截面朝左下">](images/heritage-3138-31061-obverse.jpg) [<img src="images/heritage-3138-31061-reverse.jpg" width="46%" alt="币背面，公鸡向右，左上为双蛇杖，右侧铭文自上而下排列">](images/heritage-3138-31061-reverse.jpg)
 
-图像来自 [Heritage Auctions · 3138 / 31061](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515)。背面右侧 **ΣΩΦΥΤΟΥ** 是希腊语属格，可译为“索菲特斯的”。检索时同时用 *Sophytes*、*Sophytos* 和希腊文。正面有翼形护颊，背面有公鸡和双蛇杖。仅凭这些符号或姓名，无法确认戴盔者就是发行者，或就是塞琉古一世。
+图像来自 [Heritage Auctions · 3138 / 31061](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=ListView-ShortDescription-071515)。背面右侧 **ΣΩΦΥΤΟΥ** 是希腊语属格，可译为“索菲特斯的”。检索时同时用 *Sophytes*、*Sophytos* 和希腊文。正面有翼形护颊，背面有公鸡和双蛇杖。仅凭这些符号或姓名，无法确认戴盔者就是发行者，或就是塞琉古一世。
 
 | 观点 | 主要证据 | 尚需解释 |
 |---|---|---|
@@ -41,6 +41,20 @@ O 代表正面模，R 代表背面模。相同的字母和编号指同一枚模�
 **最关键的是第 14 号。** 正面模的修刻与同一背模的磨损把两组串起来，支持四德拉克马男性头像从**无标记到 M** 的顺序。二德拉克马的样本则是 **M 到 MNA**，14 枚带 M、6 枚带 MNA。这项研究修正了 Taylor 2019 年据较小样本推断的顺序。现有表格没有列出 MNA 四德拉克马。
 
 **对第 31061 号的意义。** 这件拍品有机会与论文中 O3/R3 的图版标本对应。最有用的新材料是能读清 M 的侧光照片和能辨认同一实物的旧照。即使确认是第 23 号，它也只是这对模具的一个实例，连接两个版式的证据主要在第 14 号。
+
+### 新的拍号是否意味着新的标本？
+
+在 2026-12-31 核对的记录里，两个 2024 年拍号都能回到 Taylor 的原目录。
+
+| 论文编号 | 初次记录 | 后续拍号 | 对样本数的影响 |
+|---|---|---|---|
+| 4 · O2/R1，无 M | [Roma E-Live 4 #452](https://www.numisbids.com/sale/2898/lot/452) | [Roma XXX #307](https://www.numisbids.com/sale/7744/lot/307) | 后拍列出前拍，仍算一枚 |
+| 19 · O3/R3，有 M | [Roma E58 #401](https://www.numisbids.com/sale/3256/lot/401) | [Roma XXX #308](https://www.numisbids.com/sale/7744/lot/308) | 后拍列出前拍，仍算一枚 |
+| 23 · O3/R3，有 M | [Roma XX #337](https://www.numisbids.com/sale/4154/lot/337) | [Heritage #31061](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=ListView-ShortDescription-071515) 待拍 | 照片高度吻合，暂不增加样本，也未确认递藏 |
+
+[NGC 6055297-001](https://www.ngccoin.com/certlookup/6055297-001/NGCAncients/) 的评级日为 2020-12-10，距 Roma XX 首日 42 天。时间相容，但证书的来源栏只描述正反图案，也没有古币评级总数。需用旧标签、发票或拍卖行的书面比对来核实第 23 号。
+
+**跨面额的例子。** 第 34 号二德拉克马的 [2025 年 Leu 17 #276](https://www.numisbids.com/sale/9301/lot/276) 明确追溯到 Roma XXV #540，读作 M，标重 7.87 g，落槌 CHF 9,000。字母读法支持 Taylor，三份记录的重量仍有出入。此币只用于核对论文，未计入四德拉克马价格样本。
 
 ### 如何在图上找 M
 

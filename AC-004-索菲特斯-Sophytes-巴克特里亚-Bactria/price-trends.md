@@ -1,37 +1,50 @@
 # AC-004 · 索菲特斯四德拉克马的历史价格与转售成本
 
-**Sophytes AR Tetradrachm · Auction history and resale scenarios**　·　研究截至 2026-12-27
+**Sophytes AR Tetradrachm · Auction history and resale scenarios**　·　研究截至 2026-12-31
 
-[返回档案与原图](README.md)　·　[学术价值与 M 字版](academic-notes.md)　·　[22 笔成交及原始链接](auction-records.csv)　·　[Heritage #31061](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515)
+[返回档案与原图](README.md)　·　[学术价值与 M 字版](academic-notes.md)　·　[24 笔成交及原始链接](auction-records.csv)　·　[Heritage #31061](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=ListView-ShortDescription-071515)
 
-**目前看不出稳定的升值趋势。** 2018–2023 年，九枚 O3/R3 标本各取一笔成交，中位数为 **£16,000**。能由目录证实的两组同枚复拍，一组下跌 **29.4%**，另一组按复拍日汇率折算上涨 **51.9%**。这两组记录都发生在 Taylor 2024 年论文发表前，无法用来证明论文发表带来了涨价。
+**同模九枚，各取最近一笔，中位数为 £15,000。** 按 [2026-12-31 汇率约 1 英镑兑 1.27 美元](https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/31-12-2026) 折合约 **$19,050**。拍前 $17,000 低约 10.8%，下一口 $17,500 低约 8.1%。这里只比较未含佣的价格。九笔分布在不同年份，个体差异明显，不能当作今天随时可实现的售价。
+
+本次补入 [Roma XXX #308](https://www.numisbids.com/sale/7744/lot/308)。图录追溯至 2019 年 E58 #401，确认是第 19 号由 £16,000 跌至 £7,500。O3/R3 已核实三组复拍，两跌一涨，均发生在 Taylor 2024 年 12 月论文发表前。尚无足够成交证明价格稳定上升，或图版身份带来固定溢价。
 
 对准备竞拍的人，更重要的是离场成本。如果本次以 **$19,000** 落槌，支付 22% 买家佣金后支出 **$23,180**。假设未来转售时卖方佣金为 10%，下次要落槌约 **$25,756** 才能收回这笔钱。10% 仅用于测算，实际寄售条款另议。
 
-## 1. 同一对模具，九枚实物，十一次成交
+## 1. 同一对模具，九枚实物，十二次成交
 
-[![九枚 O3/R3 四德拉克马和两次复拍的逐笔落槌图，低点 9,500 英镑，高点 36,000 英镑，中位数 16,000 英镑](images/o3-r3-hammers.svg)](images/o3-r3-hammers.svg)
+[![九枚 O3/R3 四德拉克马共十二笔落槌，最低 7,500 英镑，最高 36,000 英镑，最近成交中位数 15,000 英镑](images/o3-r3-hammers.svg)](images/o3-r3-hammers.svg)
 
-图中每一柱代表一次成交，横向间距不代表经过的时间。蓝色每枚实物只取最早查到的 Roma 成交，橙色是同一枚后来复拍。下方 Cat. 编号对应 [Taylor 2024 图 1 及文末目录](https://www.academia.edu/126490278/Tetradrachms_and_Didrachms_of_Sophytos)。[逐笔对照表及拍品链接](README.md#auction-comparables)可用于复算。
+图中每一柱代表一次成交，横向间距不代表经过的时间。蓝柱表示每枚实物最早查到的 Roma 成交，橙柱表示同一枚后来的复拍。虚线按每枚最近一次成交计算，有复拍的三枚取橙柱，其余六枚取蓝柱。下方 Cat. 编号对应 [Taylor 2024 图 1 及文末目录](https://www.academia.edu/126490278/Tetradrachms_and_Didrachms_of_Sophytos)。[逐笔对照表及拍品链接](README.md#auction-comparables)可用于复算。
 
 | 阶段 | 观察到的成交 | 解释 |
 |---|---|---|
 | 2017–2018 · 新标本陆续出现 | 2017 年[无 M 的第 5 号](https://www.numisbids.com/sale/2154/lot/365) £44,000。2018 年[带 M 的第 18 号](https://www.numisbids.com/sale/2451/lot/348) £34,000 | 当时两份图录分别称该型已知第二、第三枚。后来样本快速增加，早期买家掌握的稀有度信息与今天不同 |
-| 2019–2021 · 同模成交集中 | 2019 年三枚为 £16,000–19,000，2020 年两枚为 £11,000、£15,000，2021 年第 22 号为 £9,500 | 三段仅计蓝柱。供应变化可能影响竞价，个体品相、拍场和买家竞争也同时变化 |
+| 2019–2021 · 同模成交集中 | 2019 年三枚为 £16,000–19,000，2020 年两枚为 £11,000、£15,000，2021 年第 22 号为 £9,500 | 本行仅计蓝柱。供应变化可能影响竞价，个体品相、拍场和买家竞争也同时变化 |
 | 2022–2023 · 高低价并存 | [第 17 号](https://www.numisbids.com/sale/5511/lot/409) £36,000，次年[第 16 号](https://www.numisbids.com/sale/6921/lot/374) £15,000 | 都重 17.04 g，图录均评 Good EF。前者宽坯、居中，两枚实物不同，不能据此给一枚币计算跌幅 |
-| 2024–2026 · 同模证据中断 | 2024 年 [Noonans #548](https://www.noonans.co.uk/archive/lot-archive/results/338187/?layout=list&offset=541520&sort=Hammer) £10,000。2025–2026 年本次未核实到新增 O3/R3 公开成交 | Noonans 标本模具未定，单独列作参考。空白年份可能有未收录交易，不能填零或推算行情 |
-| 2027 年 1 月 · 待拍 | [Heritage #31061](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=GalleryView-ShortDescription-071515) 在存档截图中竞至 $17,000 | 竞价可变，尚无该场落槌，未进入图表或成交数据 |
+| 2024 · 同模复拍 | [Roma XXX #308](https://www.numisbids.com/sale/7744/lot/308)，第 19 号，£7,500 | 原图录评 EF，背面轻微弱打。与 HA 拍品存在品相差异，不能用该低价直接定价 |
+| 2024–2026 · 其他记录 | 2024 年 [Noonans #548](https://www.noonans.co.uk/archive/lot-archive/results/338187/?layout=list&offset=541520&sort=Hammer) £10,000。2025–2026 年本次未核实到新增 O3/R3 公开成交 | Noonans 标本模具未定，单独列作参考。空白年份可能有未收录交易，不能填零或推算行情 |
+| 2027 年 1 月 · 待拍 | [Heritage #31061](https://coins.ha.com/itm/ancients/greek/ancients-bactria-early-hellenistic-era-sophytes-ca-mid-3rd-century-bc-ar-tetradrachm-27mm-1680-gm-6h-ngc-choice-au-5-5-5-5-/o/3138-31061.s?ic4=ListView-ShortDescription-071515) 截至 2026-12-31 竞至 $17,000 | 竞价可变，尚无该场落槌，未进入图表或成交数据 |
 
-九笔合计 £172,500，平均 £19,167，7 笔不高于 £19,000。两笔超过 £30,000 的成交对平均数影响较大。仅用于检验这一影响，暂去掉两笔高价，余下七笔的平均数为 **£14,643**，中位数 **£15,000**。估值以完整样本为主。
+| 同样的 9 枚实物 | 最低 | 中位数 | 平均数 | 最高 |
+|---|---:|---:|---:|---:|
+| 每枚最早一笔，2018–2023 | £9,500 | £16,000 | £19,167 | £36,000 |
+| **每枚最近一笔，2018–2024** | **£7,500** | **£15,000** | **£18,214** | **£36,000** |
+
+**如何复算**　[成交表](auction-records.csv)筛选 `o3_r3_latest=1`，按 `o3_r3_hammer_gbp` 从小到大排列，结果为 7,500、11,000、12,000、14,429.26、**15,000**、15,000、19,000、34,000、36,000。第五个数是中位数。这两行共有六笔相同记录，£1,000 的差额反映取样方法，不能解读为市场下跌 6.25%。
+
+**首笔样本的敏感性。** 九笔合计 £172,500，平均 £19,167，7 笔不高于 £19,000。两笔超过 £30,000 的成交对平均数影响较大。仅用于检验这一影响，暂去掉两笔高价，余下七笔的平均数为 **£14,643**，中位数 **£15,000**。本次预算参考每枚最近一笔的中位数。
 
 ## 2. 同一枚实物再次出售时，价格怎样变化
 
-| Taylor 编号 | 前次落槌 | 再次落槌 | 同币种变化 |
+| Taylor 编号 | 前次落槌 | 再次落槌 | 英镑名义变化 |
 |---|---|---|---:|
 | 15 · 16.96 g | 2019-11-07 [Roma E63 #370](https://www.numisbids.com/sale/3531/lot/370) £17,000 | 2020-12-17 [Roma E78 #682](https://www.numisbids.com/sale/4359/lot/682) £12,000 | **−29.4%** |
 | 22 · 16.76 g（论文） | 2021-02-04 [Roma E80 #658](https://www.numisbids.com/sale/4452/lot/658) £9,500 | 2021-10-11 [Gorny & Mosch 280 #433](https://www.gmcoinart.de/gm-auktion-280-katalog.pdfx?forced=true#page=137) [€17,000](https://www.gmcoinart.de/gorny-el-a280-281-in.pdfx?forced=true#page=13)，折 £14,429.26 | **+51.9%** |
+| 19 · 17.04 g | 2019-06-20 [Roma E58 #401](https://www.numisbids.com/sale/3256/lot/401) £16,000 | 2024-03-21 [Roma XXX #308](https://www.numisbids.com/sale/7744/lot/308) £7,500 | **−53.1%** |
 
-同枚归并依据 Taylor 目录第 15、22 号。第 22 号的 Roma 图录记 16.78 g，另一家及论文记 16.76 g，原始差异保留在表中。[拍卖时间表](https://www.gmcoinart.de/en/gm-auktion-280-katalog1.pdfx?forced=true#page=4)和 [2021 年 10 月 11 日欧洲央行参考汇率](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC%3A2021%3A413%3AFULL#page=15)对应，€17,000 × 0.84878 = £14,429.26。两组涨跌只比较名义落槌，未扣佣金和税费。持有期也不同，不宜把两者平均当成年回报。
+**另一个版别的复拍。** 第 4 号（O2/R1，无 M）由 2018 年 [Roma E-Live 4 #452](https://www.numisbids.com/sale/2898/lot/452) 的 £19,000 降至 2024 年 [Roma XXX #307](https://www.numisbids.com/sale/7744/lot/307) 的 £13,000，降幅 **31.6%**。此笔列入 24 笔总表，未进入 O3/R3 的 12 笔成交。
+
+第 15、22 号依据 Taylor 目录归并，第 19、4 号依据 Roma XXX 递藏记录归并。第 22 号的 Roma 图录记 16.78 g，另一家及论文记 16.76 g，原始差异保留在表中。[拍卖时间表](https://www.gmcoinart.de/en/gm-auktion-280-katalog1.pdfx?forced=true#page=4)和 [2021 年 10 月 11 日欧洲央行参考汇率](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC%3A2021%3A413%3AFULL#page=15)对应，€17,000 × 0.84878 = £14,429.26。以上各组只比较名义落槌，未扣佣金和税费。持有期也不同，不宜简单平均作为年回报。
 
 **流拍同样值得记录。** 以下两枚都属于无 M 组，流拍时只有估价，未按零元成交处理。
 
@@ -54,22 +67,23 @@
 
 **这份样本不支持单凭 M 加价。** 加入 [O2 二次修刻的第 14 号](https://www.numisbids.com/sale/5992/lot/539)后，M 组中位数只提高 £500。无 M 组受早期稀缺认知、成交年份、拍场及个体差异影响，无法从两组差额推导 M 应当折价多少。两组在论文里各有十枚，M 的主要价值是帮助判断铸造先后。
 
-[原始数据](auction-records.csv)共 **22 笔成交**，覆盖 Taylor 男性头像第 4–23 号中的 19 枚，另计两次复拍及 Noonans 一笔未定模参照。第 9 号在论文中列为 Hirayama 藏品，本次未找到可核实的成交价。雅典娜像、第 9 号、拍前出价与两次流拍均未计入 22 笔。
+[原始数据](auction-records.csv)共 **24 笔成交**，覆盖 Taylor 男性头像第 4–23 号中的 19 枚，另计四次复拍及 Noonans 一笔未定模参照。第 9 号在论文中列为 Hirayama 藏品，本次未找到可核实的成交价。雅典娜像、第 9 号、拍前出价与两次流拍均未计入 24 笔。
 
-- CSV 的 `sample` 是九枚 O3/R3 的首笔样本，`repeat` 是两次同枚复拍，`other` 是扩大比较范围的 11 笔。列 `o3_r3_hammer_gbp` 仅填图中十一笔。时间按专场首日或能核实的年份记录。两笔流拍的来源见 `prior_unsold_url`。
+- CSV 的 `sample` 是九枚 O3/R3 的首笔样本，`repeat` 是四次同枚复拍，其中三次属于 O3/R3，`prior_sale_url` 可回溯上一笔，`other` 是扩大比较范围的 11 笔。列 `o3_r3_hammer_gbp` 仅填图中十二笔，`o3_r3_latest` 的 1 表示最近一笔，0 表示有后续成交，其余版别留空。时间按专场首日或能核实的年份记录。两笔流拍的来源见 `prior_unsold_url`。
 - 增补的无 M 对照还包括[第 4 号 £19,000](https://www.numisbids.com/sale/2898/lot/452)、[第 8 号 £22,000](https://www.numisbids.com/sale/4955/lot/454)、[第 13 号 £26,000](https://www.numisbids.com/sale/3081/lot/597)。[第 11 号 £30,000](https://www.numisbids.com/sale/6577/lot/415)已在原档内。
 - 两笔非英镑的无 M 参照均未进入分组中位数。第 7 号为 [CNG $32,500](https://www.cngcoins.com/Coin.aspx?CoinID=371607)。第 6 号为 Grigo 旧藏，[Gorny & Mosch 297 第一部分 #121 图录](https://www.gmcoinart.de/gm-auktion-297a-katalog.pdfx?forced=true#page=44)记 17.05 g，论文记 17.01 g，[拍卖行公布售价 €30,000](https://www.gmcoinart.de/en/gorny-el-a297-2981.pdfx?forced=true#page=2)。后者采用拍卖行披露金额，未另加佣金。
 
 ## 4. 2020 年旧拍与 2027 年待拍
 
-**同一实物的身份仍待书面确认。** [Roma XX #337](https://www.numisbids.com/sale/4154/lot/337) 对应论文图 1 第 23 号。Heritage #31061 的重量、模轴和若干表面痕迹吻合，直径却相差 1 mm，且拍品说明未列这段递藏。如果最终不能确认同枚，下面只能作为两枚同模币之间的价格比较。
+**同一实物的身份仍待书面确认。** [Roma XX #337](https://www.numisbids.com/sale/4154/lot/337) 对应论文图 1 第 23 号。Heritage #31061 的重量、模轴和若干表面痕迹吻合，直径却相差 1 mm，且拍品说明未列这段递藏。[NGC 证书](https://www.ngccoin.com/certlookup/6055297-001/NGCAncients/)的评级日期为 2020-12-10，距 Roma XX 首日 42 天。时间吻合，证书未列前拍。如果最终不能确认同枚，下面只能作为两枚同模币之间的价格比较。
 
-取 2020-10-29 专场首日 [FRED DEXUSUK](https://fred.stlouisfed.org/data/DEXUSUK) 的汇率，每英镑 1.2890 美元。旧落槌 £15,000 折 **$19,335**。按 [Roma 条款第 16–18 条](https://www.numisbids.com/sales/hosted/saleterms.php?sid=4154)加 20% 基础佣金，含佣 £18,000，折 **$23,202**。若本次落槌 $19,000，含佣 $23,180，两个时期的买家名义成本只差 **$22**。
+**两个汇率服务于不同问题。** £15,000 以本次汇率约合 $19,050，供今天设定出价上限时参考。要还原当时的美元成本，则取 2020-10-29 专场首日 [FRED DEXUSUK](https://fred.stlouisfed.org/data/DEXUSUK) 的汇率，每英镑 1.2890 美元。旧落槌 £15,000 折 **$19,335**。按 [Roma 条款第 16–18 条](https://www.numisbids.com/sales/hosted/saleterms.php?sid=4154)加 20% 基础佣金，含佣 £18,000，折 **$23,202**。若本次落槌 $19,000，含佣 $23,180，两个时期的买家名义成本只差 **$22**。
 
 | 2027 年假设落槌 | 含 22% 买家佣金 | 相对旧落槌的名义变化 | 约 6.20 年的年化变化 |
 |---:|---:|---:|---:|
 | $17,000 | $20,740 | -12.1% | -2.05% |
 | $17,500 | $21,350 | -9.5% | -1.60% |
+| $18,000 | $21,960 | -6.9% | -1.15% |
 | $19,000 | $23,180 | -1.7% | -0.28% |
 | $20,000 | $24,400 | +3.4% | +0.55% |
 | $22,000 | $26,840 | +13.8% | +2.10% |
@@ -92,6 +106,20 @@
 | $50,000 | $45,000 | +$21,820 | +94.1% |
 
 即使下次落槌 **$25,000**，仍亏 **$680**。收支平衡需要 $23,180 ÷ 0.90 ≈ **$25,756**，相较买入落槌需上涨约 **35.6%**。若分五年实现，落槌年均需升约 **6.27%**，十年则需约 **3.09%**。若能免卖方佣金，门槛降为 $23,180。上述数字衡量费用门槛，不能当作未来预期涨幅。
+
+### 以转售为先，最多出到哪里？
+
+| 本次落槌 | 含佣支出 | 未来回本所需落槌，假定卖方费率 10% | 对本次价格的判断 |
+|---:|---:|---:|---|
+| $17,500 | $21,350 | $23,722 | 可参与 |
+| $18,000 | $21,960 | $24,400 | 仍有吸引力 |
+| **$19,000** | **$23,180** | **$25,756** | **投资上限** |
+| $20,000 | $24,400 | $27,111 | 需确认图版身份，适合长期收藏 |
+| $22,000 | $26,840 | $29,822 | 同一条件下的收藏上限 |
+| $25,000 | $30,500 | $33,889 | 超出预算 |
+| $30,000 | $36,600 | $40,667 | 放弃追价 |
+
+卖方佣金率是情景假设。以 $19,000 买入，未来回本所需落槌比约 $19,050 的历史参照高约 35.2%。这要求下次买家认可其品相及递藏的溢价。上限是风险取舍，不能保证转售回本。
 
 ## 6. 何时值得调整判断
 
