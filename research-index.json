@@ -29,6 +29,11 @@
       "id": "sicily",
       "title_zh": "西西里岛",
       "title_en": "Sicily"
+    },
+    {
+      "id": "roman-imperial",
+      "title_zh": "罗马帝国",
+      "title_en": "Roman Imperial"
     }
   ],
   "kinds": {
@@ -954,6 +959,209 @@
             "hammer": 15000,
             "with_premium": 18300,
             "resale_break_even_10pct_seller_fee": 20333
+          }
+        ]
+      }
+    },
+    {
+      "document_id": "AC-007",
+      "path": "AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/README.md",
+      "title_zh": "罗马帝国 · 马格嫩提乌斯三索利都斯金章（阿奎莱亚）",
+      "title_en": "Roman Empire · Magnentius AV Medallion of 3 Solidi, Aquileia",
+      "kind": "coin_research",
+      "category": "roman-imperial",
+      "language": "zh-CN",
+      "evidence_as_of": "2027-01-02",
+      "indexed_on": "2027-01-02",
+      "topics_zh": [
+        "罗马帝国",
+        "马格嫩提乌斯",
+        "阿奎莱亚",
+        "三索利都斯金章",
+        "骑马皇帝",
+        "国家的解放者",
+        "刷擦",
+        "埃莫纳窖藏研究",
+        "同版复拍"
+      ],
+      "topics_en": [
+        "Roman Imperial",
+        "Magnentius",
+        "Aquileia",
+        "AV Medallion of 3 Solidi",
+        "SMAQ",
+        "LIBERATOR REI PVBLICAE",
+        "RIC VIII Aquileia 128",
+        "Bastien 339",
+        "Emona",
+        "Jeločnik 1967",
+        "Fine Style",
+        "brushed",
+        "NGC 8985970-001",
+        "Heritage 3138 31130"
+      ],
+      "question_zh": "13.53 克能否确认论文标本身份？同版与近似版各自的复拍价格，能否支持 9 万美元的落槌上限？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "NGC 8985970-001，2026-12-01 评为 Choice AU，打制 5/5、表面 3/5，Fine Style，注明 brushed。Heritage 著录为 RIC VIII 128。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "Jeločnik 1967 年目录第 12、13 号同模，第 13 号同重。本枚与二者均无已核实的实物关联，早期递藏待查。"
+        },
+        {
+          "tag": "MARKET",
+          "text_zh": "四笔成交涉及两枚对照品。本枚未核实递藏与刷擦程度前暂缓竞价。核实后以转售为先，上限为落槌 90,000 美元，含佣 109,800 美元。"
+        }
+      ],
+      "scope_zh": "拍前研究。拍卖行的评级统计覆盖 Magnentius 的 Medallion 类别，未给出 RIC 128 的全球存世量。未上手。",
+      "related_ids": [],
+      "specimen": {
+        "ngc_cert": "8985970-001",
+        "ngc_grade_date": "2026-12-01",
+        "ngc_cert_url": "https://www.ngccoin.com/certlookup/8985970-001/NGCAncients/",
+        "ngc_population": null,
+        "heritage_population_guide": {
+          "as_of": "2027-01-02",
+          "scope": "Roman Imperial / Magnentius / Medallion",
+          "total": 3,
+          "in_grade": 1,
+          "higher": 1,
+          "by_grade": {
+            "AU★": 1,
+            "Choice AU": 1,
+            "MS★": 1
+          },
+          "source_url": "https://coins.ha.com/itm/ancients/roman-imperial/ancients-magnentius-ad-350-353-av-medallion-of-3-solidi-34mm-1353-gm-11h-ngc-choice-au-5-5-3-5-fine-style-brushed/o/3138-31130.s?ic4=ListView-ShortDescription-071515"
+        },
+        "unique_top_certified_verified": false,
+        "grade": "Choice AU",
+        "strike": "5/5",
+        "surface": "3/5",
+        "style": "Fine Style",
+        "comment": "brushed",
+        "weight_g": 13.53,
+        "diameter_mm": 34,
+        "die_axis_h": 11,
+        "mint": "Aquileia",
+        "mintmark": "SMAQ",
+        "date": "Circa AD 351 (Heritage 3138)",
+        "denomination": "AV Medallion of 3 Solidi",
+        "references": [
+          "RIC VIII Aquileia 128",
+          "Bastien 339",
+          "Jeločnik 1967, p. 215, no. 12, pl. XXXVI.5 (type reference)"
+        ],
+        "provenance": []
+      },
+      "index_image": {
+        "path": "AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/images/heritage-3138-31130-obverse.webp",
+        "alt_zh": "AC-007 金章正面，马格嫩提乌斯裸首披甲右向胸像",
+        "credit": "Heritage Auctions, HA.com",
+        "source_url": "https://coins.ha.com/itm/ancients/roman-imperial/ancients-magnentius-ad-350-353-av-medallion-of-3-solidi-34mm-1353-gm-11h-ngc-choice-au-5-5-3-5-fine-style-brushed/o/3138-31130.s?ic4=ListView-ShortDescription-071515",
+        "auction": "NYINC #3138",
+        "lot": "31130",
+        "format": "photograph"
+      },
+      "additional_images": [
+        {
+          "path": "AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/images/heritage-3138-31130-reverse.webp",
+          "alt_zh": "AC-007 金章背面，光环骑士向戴城冠的女子伸手，下方有 SMAQ 厂记",
+          "credit": "Heritage Auctions, HA.com",
+          "source_url": "https://coins.ha.com/itm/ancients/roman-imperial/ancients-magnentius-ad-350-353-av-medallion-of-3-solidi-34mm-1353-gm-11h-ngc-choice-au-5-5-3-5-fine-style-brushed/o/3138-31130.s?ic4=ListView-ShortDescription-071515",
+          "auction": "NYINC #3138",
+          "lot": "31130",
+          "format": "photograph"
+        }
+      ],
+      "auction_records": "AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/auction-records.csv",
+      "paper": {
+        "title": "Les multiples d’or de Magnence découverts à Emona",
+        "author": "Aleksander Jeločnik",
+        "journal": "Revue numismatique, 6e série, tome 9 (1967)",
+        "pages": "209–235",
+        "url": "https://www.persee.fr/doc/numi_0484-8942_1967_num_6_9_949",
+        "doi": "https://doi.org/10.3406/numi.1967.949",
+        "catalogue_page": 215,
+        "entries": [
+          {
+            "no": 12,
+            "weight_g": 13.67,
+            "location_as_published": "Ljubljana",
+            "plate": "XXXVI, 5"
+          },
+          {
+            "no": 13,
+            "weight_g": 13.53,
+            "location_as_published": "Museo Nazionale Romano",
+            "same_dies_as": 12
+          }
+        ],
+        "same_specimen_confirmed": false
+      },
+      "auction": {
+        "house": "Heritage Auctions",
+        "sale": "3138",
+        "lot": "31130",
+        "date_local": "2027-01-11",
+        "session_start": "2027-01-11T14:00:00-06:00",
+        "proxy_bidding_ends": "2027-01-11T13:50:00-06:00",
+        "currency": "USD",
+        "buyer_premium_percent": 22,
+        "snapshot_date": "2027-01-02",
+        "bid_at_snapshot": 82500,
+        "bid_with_premium_at_snapshot": 100650,
+        "next_bid_at_snapshot": 85000,
+        "next_bid_with_premium_usd": 103700,
+        "status": "pre-sale",
+        "result": null,
+        "url": "https://coins.ha.com/itm/ancients/roman-imperial/ancients-magnentius-ad-350-353-av-medallion-of-3-solidi-34mm-1353-gm-11h-ngc-choice-au-5-5-3-5-fine-style-brushed/o/3138-31130.s?ic4=ListView-ShortDescription-071515"
+      },
+      "analysis": {
+        "as_of": "2027-01-02",
+        "focus": "resale",
+        "decision_zh": "暂缓出价，取得可核实的早期递藏和斜光视频，确认刷擦程度可接受后再考虑。",
+        "max_hammer_usd": 90000,
+        "max_with_premium_usd": 109800,
+        "previous_sale": null,
+        "price_history": {
+          "completed_sales": 4,
+          "distinct_comparison_specimens": 2,
+          "same_specimen_sales": 0,
+          "same_type_sales": 2,
+          "related_type_sales": 2
+        },
+        "bid_scenarios_usd": [
+          {
+            "hammer": 82500,
+            "with_premium": 100650,
+            "resale_break_even_10pct_seller_fee": 111833
+          },
+          {
+            "hammer": 85000,
+            "with_premium": 103700,
+            "resale_break_even_10pct_seller_fee": 115222
+          },
+          {
+            "hammer": 90000,
+            "with_premium": 109800,
+            "resale_break_even_10pct_seller_fee": 122000
+          },
+          {
+            "hammer": 100000,
+            "with_premium": 122000,
+            "resale_break_even_10pct_seller_fee": 135556
+          },
+          {
+            "hammer": 110000,
+            "with_premium": 134200,
+            "resale_break_even_10pct_seller_fee": 149111
+          },
+          {
+            "hammer": 130000,
+            "with_premium": 158600,
+            "resale_break_even_10pct_seller_fee": 176222
           }
         ]
       }

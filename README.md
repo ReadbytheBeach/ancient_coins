@@ -81,4 +81,16 @@ Each record follows one specimen through its attribution, grade, provenance and 
 
 [**AC-006 完整档案**](AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/README.md) · 4.25 g · [NGC 4627429-003](https://www.ngccoin.com/certlookup/4627429-003/NGCAncients/)（2018-05-14） · [2018 年同枚成交](https://coins.ha.com/itm/greek/ancient-coins/ancients-sicily-syracuse-hieron-ii-275-215-bc-av-decadrachm-or-hemistater-165mm-425-gm-5h-andnbsp-ngc-ms-5-5-4-5-fine-st/a/3066-30010.s?ic4=ListView-ShortDescription-071515) · [五处细节图解 · 下载 HTML](https://github.com/ReadbytheBeach/ancient_coins/raw/refs/heads/main/AC-006-%E5%B8%8C%E8%80%B6%E9%9A%86%E4%BA%8C%E4%B8%96-Hieron-II-%E5%8F%99%E6%8B%89%E5%8F%A4-Syracuse/Hieron_II_31010_%E7%BB%86%E8%8A%82%E5%9B%BE%E8%A7%A3.html) · [14 笔成交及来源](AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/auction-records.csv)
 
+### 罗马帝国 · Roman Imperial
+
+| 编号 · ID | 中文档案 | English title | 铸期 · Struck | 评级 · Grade |
+|---|---|---|---|---|
+| AC-007 | [马格嫩提乌斯三索利都斯金章 · 阿奎莱亚](AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/README.md) | [Magnentius AV Medallion of 3 Solidi · Aquileia](AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/README.md) | 约公元 351 年（本场图录） | NGC Choice AU 5/5 · 3/5 · Fine Style · brushed |
+
+[<img src="AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/images/heritage-3138-31130-obverse.webp" alt="AC-007 金章正面，马格嫩提乌斯裸首披甲右向胸像" width="48%">](https://coins.ha.com/itm/ancients/roman-imperial/ancients-magnentius-ad-350-353-av-medallion-of-3-solidi-34mm-1353-gm-11h-ngc-choice-au-5-5-3-5-fine-style-brushed/o/3138-31130.s?ic4=ListView-ShortDescription-071515) [<img src="AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/images/heritage-3138-31130-reverse.webp" alt="AC-007 金章背面，光环骑士向戴城冠的女子伸手，下方有 SMAQ 厂记" width="48%">](https://coins.ha.com/itm/ancients/roman-imperial/ancients-magnentius-ad-350-353-av-medallion-of-3-solidi-34mm-1353-gm-11h-ngc-choice-au-5-5-3-5-fine-style-brushed/o/3138-31130.s?ic4=ListView-ShortDescription-071515)
+
+图片来源 · Image credit　[Heritage Auctions（HA.com） · NYINC #3138 · Lot 31130](https://coins.ha.com/itm/ancients/roman-imperial/ancients-magnentius-ad-350-353-av-medallion-of-3-solidi-34mm-1353-gm-11h-ngc-choice-au-5-5-3-5-fine-style-brushed/o/3138-31130.s?ic4=ListView-ShortDescription-071515)
+
+[**AC-007 完整档案**](AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/README.md) · 13.53 g · RIC VIII 128 · [NGC 8985970-001](https://www.ngccoin.com/certlookup/8985970-001/NGCAncients/)（2026-12-01） · [两枚对照品的四笔成交](AC-007-马格嫩提乌斯-Magnentius-阿奎莱亚-Aquileia/auction-records.csv) · [Jeločnik 1967 论文](https://www.persee.fr/doc/numi_0484-8942_1967_num_6_9_949)
+
 [结构化索引 · Machine-readable index](research-index.json) · 更新于 2027-01-02
