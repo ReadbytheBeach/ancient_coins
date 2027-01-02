@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "ReadbytheBeach/ancient_coins",
   "primary_language": "zh-CN",
-  "updated_on": "2026-12-31",
+  "updated_on": "2027-01-02",
   "reference_format": "https://github.com/ReadbytheBeach/robot-rsi-research",
   "categories": [
     {
@@ -749,6 +749,213 @@
           "snapshot_date": "2026-12-26",
           "result": null
         }
+      }
+    },
+    {
+      "document_id": "AC-006",
+      "path": "AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/README.md",
+      "title_zh": "西西里岛 · 叙拉古希耶隆二世十德拉克马金币（棕榈枝与双马战车）",
+      "title_en": "Sicily · Syracuse, Hieron II AV Decadrachm, Palm Branch and Biga",
+      "kind": "coin_research",
+      "category": "sicily",
+      "language": "zh-CN",
+      "evidence_as_of": "2027-01-02",
+      "indexed_on": "2027-01-02",
+      "topics_zh": [
+        "西西里岛",
+        "叙拉古",
+        "希耶隆二世",
+        "十德拉克马金币",
+        "半斯塔特",
+        "珀耳塞福涅",
+        "麦穗冠",
+        "棕榈枝",
+        "双马战车",
+        "移模",
+        "同枚复拍"
+      ],
+      "topics_en": [
+        "Syracuse",
+        "Sicily",
+        "Hieron II",
+        "Hiero II",
+        "AV Decadrachm",
+        "Hemistater",
+        "Persephone",
+        "ΙΕΡΩΝΟΣ",
+        "Palm branch",
+        "Biga",
+        "Die shift",
+        "Fine Style",
+        "NGC 4627429-003",
+        "Heritage 3066 30010",
+        "Heritage 3138 31010"
+      ],
+      "question_zh": "如何从边珠和车轮判断移模？2018 年的同枚成交和棕榈枝型的复拍记录支持怎样的出价？",
+      "reading_summary": [
+        {
+          "tag": "FACT",
+          "text_zh": "NGC 4627429-003 于 2018-05-14 获评 MS★，打制 5/5、表面 4/5，Fine Style，移模。2018 年 Heritage 3066 第 30010 号含佣成交 9,000 美元。"
+        },
+        {
+          "tag": "DISCUSSION",
+          "text_zh": "正面边珠重影较清楚，车轮的平行线成因仍待核实。版别与 2026 年成交 79,300 美元的牛头骨型不同。"
+        },
+        {
+          "tag": "MARKET",
+          "text_zh": "14 笔成交按实物和版别分组。转售优先出价上限 9,500 美元，含佣 11,590 美元。长期收藏上限 11,000 美元。"
+        }
+      ],
+      "scope_zh": "以 NGC 证书、拍卖图录、合照及 Numista 为据。未上手，存世量、最高评级排名及图录尺寸和模轴差异原因未明。",
+      "related_ids": [
+        "AC-005",
+        "AC-004"
+      ],
+      "specimen": {
+        "ngc_cert": "4627429-003",
+        "ngc_grade_date": "2018-05-14",
+        "ngc_cert_url": "https://www.ngccoin.com/certlookup/4627429-003/NGCAncients/",
+        "ngc_population": null,
+        "unique_top_certified_verified": false,
+        "grade": "MS★",
+        "strike": "5/5",
+        "surface": "4/5",
+        "style": "Fine Style",
+        "comment": "die shift",
+        "weight_g": 4.25,
+        "diameter_mm": 16,
+        "die_axis_h": 2,
+        "mint": "Syracuse, Sicily",
+        "date": "Circa 220–217 BC (Heritage 3138)",
+        "denomination": "AV Decadrachm(?) / Hemistater",
+        "references": [
+          "Gulbenkian 349",
+          "HGC 2, 1540",
+          "BMC 509"
+        ],
+        "provenance": [
+          "Heritage Auctions 3066, 2018-08-17, lot 30010"
+        ]
+      },
+      "index_image": {
+        "path": "AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/images/heritage-3138-31010.webp",
+        "alt_zh": "AC-006 希耶隆二世金币，左为戴麦穗冠的珀耳塞福涅及棕榈枝，右为双马战车与王名",
+        "credit": "Heritage Auctions, HA.com",
+        "source_url": "https://coins.ha.com/itm/ancients/greek/ancients-sicily-syracuse-hieron-ii-ca-275-215-bc-av-decadrachm-16mm-425-gm-2h-ngc-ms-5-5-4-5-fine-style-die-shift/o/3138-31010.s?ic4=ListView-ShortDescription-071515",
+        "auction": "NYINC #3138",
+        "lot": "31010",
+        "format": "photograph"
+      },
+      "illustrated_guide_zh": "AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/Hieron_II_31010_细节图解.html",
+      "auction_records": "AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/auction-records.csv",
+      "auction": {
+        "house": "Heritage Auctions",
+        "sale": "3138",
+        "lot": "31010",
+        "date_local": "2027-01-11",
+        "session_start": "2027-01-11T14:00:00-06:00",
+        "proxy_bidding_ends": "2027-01-11T13:50:00-06:00",
+        "currency": "USD",
+        "buyer_premium_percent": 22,
+        "snapshot_date": "2027-01-02",
+        "bid_at_snapshot": 8000,
+        "bid_with_premium_at_snapshot": 9760,
+        "next_bid_at_snapshot": 8250,
+        "next_bid_with_premium_usd": 10065,
+        "status": "pre-sale",
+        "result": null,
+        "url": "https://coins.ha.com/itm/ancients/greek/ancients-sicily-syracuse-hieron-ii-ca-275-215-bc-av-decadrachm-16mm-425-gm-2h-ngc-ms-5-5-4-5-fine-style-die-shift/o/3138-31010.s?ic4=ListView-ShortDescription-071515"
+      },
+      "analysis": {
+        "as_of": "2027-01-02",
+        "focus": "resale",
+        "target_hammer_usd": [
+          8500,
+          9000
+        ],
+        "max_hammer_usd": 9500,
+        "max_with_premium_usd": 11590,
+        "collection_max_hammer_usd": 11000,
+        "collection_max_with_premium_usd": 13420,
+        "forecast_hammer_usd": [
+          10000,
+          15000
+        ],
+        "forecast_confidence": "low",
+        "previous_sale": {
+          "house": "Heritage Auctions",
+          "sale": "3066",
+          "lot": "30010",
+          "date": "2018-08-17",
+          "diameter_mm": 16.5,
+          "die_axis_h": 5,
+          "weight_g": 4.25,
+          "hammer_usd": 7500,
+          "hammer_basis": "derived_from_total",
+          "with_premium_usd": 9000,
+          "buyer_premium_percent": 20,
+          "url": "https://coins.ha.com/itm/greek/ancient-coins/ancients-sicily-syracuse-hieron-ii-275-215-bc-av-decadrachm-or-hemistater-165mm-425-gm-5h-andnbsp-ngc-ms-5-5-4-5-fine-st/a/3066-30010.s?ic4=ListView-ShortDescription-071515"
+        },
+        "price_history": {
+          "completed_sales": 14,
+          "same_specimen_sales": 1,
+          "palm_comparisons": 9,
+          "other_variants": 4
+        },
+        "subjective_scores_out_of_10": {
+          "obverse_art": 9.7,
+          "obverse_preservation": 9.2,
+          "reverse_art": 8.8,
+          "reverse_completeness": 7.8,
+          "eye_appeal": 9.2
+        },
+        "bid_scenarios_usd": [
+          {
+            "hammer": 8000,
+            "with_premium": 9760,
+            "resale_break_even_10pct_seller_fee": 10844
+          },
+          {
+            "hammer": 8250,
+            "with_premium": 10065,
+            "resale_break_even_10pct_seller_fee": 11183
+          },
+          {
+            "hammer": 8500,
+            "with_premium": 10370,
+            "resale_break_even_10pct_seller_fee": 11522
+          },
+          {
+            "hammer": 9000,
+            "with_premium": 10980,
+            "resale_break_even_10pct_seller_fee": 12200
+          },
+          {
+            "hammer": 9500,
+            "with_premium": 11590,
+            "resale_break_even_10pct_seller_fee": 12878
+          },
+          {
+            "hammer": 10000,
+            "with_premium": 12200,
+            "resale_break_even_10pct_seller_fee": 13556
+          },
+          {
+            "hammer": 11000,
+            "with_premium": 13420,
+            "resale_break_even_10pct_seller_fee": 14911
+          },
+          {
+            "hammer": 12000,
+            "with_premium": 14640,
+            "resale_break_even_10pct_seller_fee": 16267
+          },
+          {
+            "hammer": 15000,
+            "with_premium": 18300,
+            "resale_break_even_10pct_seller_fee": 20333
+          }
+        ]
       }
     }
   ],

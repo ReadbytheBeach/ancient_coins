@@ -65,6 +65,7 @@ Each record follows one specimen through its attribution, grade, provenance and 
 | 编号 · ID | 中文档案 | English title | 铸期 · Struck | 评级 · Grade |
 |---|---|---|---|---|
 | AC-005 | [纳克索斯四德拉克马银币 · 酒神与西勒诺斯](AC-005-西西里-Sicily-纳克索斯-Naxos/README.md) | [Naxos AR Tetradrachm · Dionysos and Silenos](AC-005-西西里-Sicily-纳克索斯-Naxos/README.md) | 约公元前 461–430 年 | CNG Near EF |
+| AC-006 | [叙拉古希耶隆二世十德拉克马金币 · 棕榈枝与双马战车](AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/README.md) | [Syracuse · Hieron II AV Decadrachm, Palm Branch and Biga](AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/README.md) | 约公元前 220–217 年（本场图录） | NGC MS★ 5/5 · 4/5 · Fine Style · die shift |
 
 [![AC-005 纳克索斯四德拉克马银币，Randazzo 230，左为酒神侧像，右为蹲坐举杯的西勒诺斯](AC-005-西西里-Sicily-纳克索斯-Naxos/images/cng-triton-xxx-48-randazzo-230.png)](https://cngcoins.com/Lot.aspx?BACK_URL=%2FLots.aspx%3FIS_ADVANCED%3D1%26PAGE%3D1%26PAGE_NUM%3D100%26SEARCH_IN_CONTAINER_TYPE_ID_1%3D1%26SEARCH_IN_CONTAINER_TYPE_ID_2%3D1%26SEARCH_IN_CONTAINER_TYPE_ID_3%3D1%26SEARCH_IN_ITEM_ADD_DATE%3D1%26dd_ITEM_ADD_DATE%3D1%26mm_ITEM_ADD_DATE%3D6%26yyyy_ITEM_ADD_DATE%3D2022&LOT_ID=217513)
 
@@ -72,4 +73,12 @@ Each record follows one specimen through its attribution, grade, provenance and 
 
 [**AC-005 完整档案**](AC-005-西西里-Sicily-纳克索斯-Naxos/README.md) · 17.35 g · Cahn 54 · [Randazzo 230 窖藏著录](https://www.academia.edu/126124351/The_Randazzo_Hoard_1980_and_Sicilian_Chronology_in_the_Early_Fifth_Century_B_C) · [5 笔同模成交](AC-005-西西里-Sicily-纳克索斯-Naxos/auction-records.csv) · [同窖藏 231 号对照](https://nomosag.com/nomos-1/25)
 
-[结构化索引 · Machine-readable index](research-index.json) · 更新于 2026-12-31
+#### AC-006 · 叙拉古 · Syracuse
+
+[![AC-006 希耶隆二世金币，左为戴麦穗冠的珀耳塞福涅及棕榈枝，右为双马战车与王名](AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/images/heritage-3138-31010.webp)](https://coins.ha.com/itm/ancients/greek/ancients-sicily-syracuse-hieron-ii-ca-275-215-bc-av-decadrachm-16mm-425-gm-2h-ngc-ms-5-5-4-5-fine-style-die-shift/o/3138-31010.s?ic4=ListView-ShortDescription-071515)
+
+图片来源 · Image credit　[Heritage Auctions（HA.com） · NYINC #3138 · Lot 31010](https://coins.ha.com/itm/ancients/greek/ancients-sicily-syracuse-hieron-ii-ca-275-215-bc-av-decadrachm-16mm-425-gm-2h-ngc-ms-5-5-4-5-fine-style-die-shift/o/3138-31010.s?ic4=ListView-ShortDescription-071515)
+
+[**AC-006 完整档案**](AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/README.md) · 4.25 g · [NGC 4627429-003](https://www.ngccoin.com/certlookup/4627429-003/NGCAncients/)（2018-05-14） · [2018 年同枚成交](https://coins.ha.com/itm/greek/ancient-coins/ancients-sicily-syracuse-hieron-ii-275-215-bc-av-decadrachm-or-hemistater-165mm-425-gm-5h-andnbsp-ngc-ms-5-5-4-5-fine-st/a/3066-30010.s?ic4=ListView-ShortDescription-071515) · [五处细节图解 · 下载 HTML](https://github.com/ReadbytheBeach/ancient_coins/raw/refs/heads/main/AC-006-%E5%B8%8C%E8%80%B6%E9%9A%86%E4%BA%8C%E4%B8%96-Hieron-II-%E5%8F%99%E6%8B%89%E5%8F%A4-Syracuse/Hieron_II_31010_%E7%BB%86%E8%8A%82%E5%9B%BE%E8%A7%A3.html) · [14 笔成交及来源](AC-006-希耶隆二世-Hieron-II-叙拉古-Syracuse/auction-records.csv)
+
+[结构化索引 · Machine-readable index](research-index.json) · 更新于 2027-01-02
